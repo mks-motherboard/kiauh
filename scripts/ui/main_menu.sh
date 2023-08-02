@@ -77,10 +77,10 @@ function print_klipper_repo() {
 
   if [[ ${klipper_status} == "Not installed!" ]]; then
     repo="${red}-${white}"
-  elif [[ -n ${repo} && ${repo} != "KLIPPER3D/KLIPPER"  ]]; then
+  elif [[ -n ${repo} && ${repo} != "haicZhou/KLIPPER"  ]]; then
     repo="${cyan}custom${white}"
   else
-    repo="${cyan}Klipper3d/klipper${white}"
+    repo="${cyan}haicZhou/klipper${white}"
   fi
 
   printf "%-28s" "${repo}"
