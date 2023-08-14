@@ -33,12 +33,12 @@ function set_globals() {
   #================== KLIPPER ===================#
   KLIPPY_ENV="${HOME}/klippy-env"
   KLIPPER_DIR="${HOME}/klipper"
-  KLIPPER_REPO="https://github.com/haicZhou/klipper.git"
+  KLIPPER_REPO="https://zhc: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@github.com/haicZhou/klipper.git"
 
   #================= MOONRAKER ==================#
   MOONRAKER_ENV="${HOME}/moonraker-env"
   MOONRAKER_DIR="${HOME}/moonraker"
-  MOONRAKER_REPO="https://github.com/haicZhou/moonraker.git"
+  MOONRAKER_REPO="https://zhc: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@github.com/haicZhou/moonraker.git"
 
   #================= MAINSAIL ===================#
   MAINSAIL_DIR="${HOME}/mainsail"
@@ -49,16 +49,16 @@ function set_globals() {
   #=============== KLIPPERSCREEN ================#
   KLIPPERSCREEN_ENV="${HOME}/.KlipperScreen-env"
   KLIPPERSCREEN_DIR="${HOME}/KlipperScreen"
-  KLIPPERSCREEN_REPO="https://github.com/haicZhou/KlipperScreen.git"
+  KLIPPERSCREEN_REPO="https://zhc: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@github.com/haicZhou/KlipperScreen.git"
 
   #========== MOONRAKER-TELEGRAM-BOT ============#
   TELEGRAM_BOT_ENV="${HOME}/moonraker-telegram-bot-env"
   TELEGRAM_BOT_DIR="${HOME}/moonraker-telegram-bot"
-  TELEGRAM_BOT_REPO="https://github.com/haicZhou/moonraker-telegram-bot.git"
+  TELEGRAM_BOT_REPO="https://zhc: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@github.com/haicZhou/moonraker-telegram-bot.git"
 
   #=============== PRETTY-GCODE =================#
   PGC_DIR="${HOME}/pgcode"
-  PGC_REPO="https://github.com/haicZhou/pgcode"
+  PGC_REPO="https://zhc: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@github.com/haicZhou/pgcode"
 
   #================== NGINX =====================#
   NGINX_SA="/etc/nginx/sites-available"
@@ -67,20 +67,20 @@ function set_globals() {
 
   #=============== MOONRAKER-OBICO ================#
   MOONRAKER_OBICO_DIR="${HOME}/moonraker-obico"
-  MOONRAKER_OBICO_REPO="https://github.com/haicZhou/moonraker-obico.git"
+  MOONRAKER_OBICO_REPO="https://zhc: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@github.com/haicZhou/moonraker-obico.git"
 
   #=============== OCTOEVERYWHERE ================#
   OCTOEVERYWHERE_ENV="${HOME}/octoeverywhere-env"
   OCTOEVERYWHERE_DIR="${HOME}/octoeverywhere"
-  OCTOEVERYWHERE_REPO="https://github.com/haicZhou/OctoPrint-OctoEverywhere.git"
+  OCTOEVERYWHERE_REPO="https://zhc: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@github.com/haicZhou/OctoPrint-OctoEverywhere.git"
 
   #=============== Crowsnest ================#
   CROWSNEST_DIR="${HOME}/crowsnest"
-  CROWSNEST_REPO="https://github.com/haicZhou/crowsnest.git"
+  CROWSNEST_REPO="https://zhc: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@github.com/haicZhou/crowsnest.git"
 
   #=============== Mobileraker ================#
   MOBILERAKER_ENV="${HOME}/mobileraker-env"
   MOBILERAKER_DIR="${HOME}/mobileraker_companion"
-  MOBILERAKER_REPO="https://github.com/haicZhou/mobileraker_companion.git"
+  MOBILERAKER_REPO="https://zhc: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@github.com/haicZhou/mobileraker_companion.git"
 
 }
